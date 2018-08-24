@@ -1,1 +1,0 @@
-Developed with Aloha by Hoʻomaluō Labs. 
