@@ -1,0 +1,1 @@
+Welcome to our first Python data science and applied mathematics course. 
